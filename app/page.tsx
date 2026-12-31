@@ -36,7 +36,7 @@ export default function Home(){
   return <>
     <header className="top"><div className="wrap nav">
       <div className="logo">مصر <span>باي</span></div>
-      <nav className="links"><a href="#services">الخدمات</a><a href="#pay">ادفع فاتورة</a><a href="#merchants">للتجار</a></nav>
+      <nav className="links"><a href="#services">الخدمات</a><a href="#pay">ادفع فاتورة</a><a href="#merchants">للتجار</a><a href="/login">دخول الإدارة</a></nav>
       <button className="btn" onClick={()=>document.getElementById("pay")?.scrollIntoView({behavior:"smooth"})}>ابدأ الدفع</button>
     </div></header>
 
